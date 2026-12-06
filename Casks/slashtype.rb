@@ -1,19 +1,22 @@
 cask "slashtype" do
-  version "0.1.3"
-  sha256 "eaa7321fbad2b6d33e18851bc311a51fb4ef3016a9f4a55ab7d6893367450a82"
+  version "0.2.0"
+  sha256 "8f328f6cea83d6fbc52514c081abc3e8d0d4b27748eb73081a639777f3893b10"
 
   url "https://slashtype.co/download/Slashtype-#{version}.zip"
   name "Slashtype"
   desc "Cloud-synced native Swift text expander for macOS"
   homepage "https://slashtype.co/?utm_source=homebrew"
 
+  auto_updates true
   depends_on macos: ">= :ventura"
 
   app "Slashtype.app"
 
+  zap trash: "~/Library/Application Support/Slashtype"
+
   caveats <<~EOS
-    Launch Slashtype from Applications, click "/" in your menu bar, and choose
-    "Connect This Mac..." to pair with your cloud snippet library at https://slashtype.co.
-    Allow Slashtype under System Settings > Privacy & Security > Accessibility.
+    On first launch Slashtype offers to connect this Mac to your snippet library
+    at https://slashtype.co (free to start). Then allow Slashtype under
+    System Settings > Privacy & Security > Accessibility.
   EOS
 end
