@@ -1,12 +1,11 @@
 # Homebrew Tap for Slashtype
 
-Native Swift/AppKit menu-bar text expander for macOS that keeps one cloud snippet library synced across all your Macs. Type `/keyword` in any app (Terminal, VS Code, browsers, Slack, Mail) and get the full text, offline-ready.
+Native Swift + AppKit menu-bar text expander for macOS (Apple Developer ID notarized, Universal Apple Silicon + Intel) that keeps one cloud snippet library synced across all your Macs. Type `/keyword` in any app (Terminal, iTerm2, Warp, VS Code, browsers, Slack, Mail, and Screen Sharing / Parsec / RDP windows) and get the full text, offline-ready.
 
 ## Install with Homebrew
 
 ```bash
-brew tap founden-bot/slashtype
-brew install --cask slashtype
+brew install --cask founden-bot/slashtype/slashtype
 ```
 
 Or install and pair in one step from Terminal:
@@ -15,15 +14,16 @@ Or install and pair in one step from Terminal:
 curl -fsSL https://slashtype.co/install/homebrew | sh
 ```
 
-## Why Slashtype
+## Why Slashtype (v0.2.1)
 
-- **Native Swift + AppKit**: ~400 KB menu bar app, zero Electron overhead, local offline cache.
-- **Syncs across Macs**: Edit a snippet once on the web; every Mac updates within seconds.
-- **Easy import**: Bring snippets from Raycast JSON, Alfred `.alfredsnippets`, TextExpander CSV, Espanso YAML, aText CSV, or macOS Text Substitutions.
-- **Flat pricing**: Free for 20 snippets on 1 Mac. Personal ($3/mo or $24/yr for 5 Macs). Team ($29/mo or $240/yr for up to 25 team Macs).
+- **Native Swift + AppKit (~470 KB)**: Apple Developer ID signed & notarized, macOS hardened runtime, zero Electron overhead, local offline cache.
+- **Terminal & Remote Desktop aware**: Pastes multi-line commands atomically in local terminals (never fires `Return` mid-command, concealed/transient pasteboard) and switches to layout-aware keystrokes inside Screen Sharing, Parsec, Windows App (RDP), Jump Desktop, and VNC ([details](https://slashtype.co/terminal-and-ssh-snippets-mac?utm_source=homebrew)).
+- **Works with Raycast & Alfred**: Official Raycast Store extension (`raycast://extensions/slashtype/slashtype`) and Alfred workflow included.
+- **Easy migration**: Import Raycast JSON, Alfred `.alfredsnippets`, TextExpander CSV, Espanso YAML, aText CSV, or macOS Text Substitutions in one step.
+- **No-subscription Personal option**: Free for 20 snippets on 1 Mac (no card). Personal: **$39 once for life** (or $24/yr) for unlimited snippets across up to 5 Macs. Team: **$240/yr flat** (or $29/mo) for up to 25 team Macs ([TextExpander Team comparison](https://slashtype.co/textexpander-teams-alternative?utm_source=homebrew)).
 
-Learn more at [slashtype.co](https://slashtype.co/?utm_source=homebrew) or [slashtype.co/teams](https://slashtype.co/teams?utm_source=homebrew).
+Learn more at [slashtype.co](https://slashtype.co/?utm_source=homebrew) or [slashtype.co/pricing](https://slashtype.co/pricing?utm_source=homebrew).
 
-## Free Mac Workflow Snippet Packs (180 Shortcuts)
+## Free Mac Workflow Snippet Packs (18 Packs, 232 Shortcuts)
 
-Import 14 ready-to-use packs (Customer Support, Recruiters, Sales SDRs, Developers/Git/Terminal, SQL, Clinical SOAP notes, Real Estate, Founders, Legal) in one click at [slashtype.co/snippet-packs](https://slashtype.co/snippet-packs?utm_source=homebrew) or grab open-format files in [founden-bot/mac-snippet-packs](https://github.com/founden-bot/mac-snippet-packs).
+Import 18 ready-to-use CC0 packs (AI Prompts & Code Review, DevOps K8s/Docker/SSH, Git & Terminal, SQL, Customer Support, IT Helpdesk, Technical Recruiters, Sales SDRs, Accounting & Finance, Clinical SOAP notes, Real Estate, Founders, Legal) in one click at [slashtype.co/snippet-packs](https://slashtype.co/snippet-packs?utm_source=homebrew) or grab open-format files in [founden-bot/mac-snippet-packs](https://github.com/founden-bot/mac-snippet-packs).
