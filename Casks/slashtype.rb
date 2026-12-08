@@ -1,6 +1,6 @@
 cask "slashtype" do
-  version "0.2.1"
-  sha256 "0656ae8317507d9f1a97fea99d54e9040d11dc3dc17e2f1b12c630ad1a3cda51"
+  version "0.2.2"
+  sha256 "ef32b449654e9593bc79612b215a5ff93b2d9b12bd9439858a756f8ef7013732"
 
   url "https://slashtype.co/download/Slashtype-#{version}.zip"
   name "Slashtype"
