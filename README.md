@@ -27,3 +27,11 @@ Learn more at [slashtype.co](https://slashtype.co/?utm_source=homebrew) or [slas
 ## Free Mac Workflow Snippet Packs (18 Packs, 232 Shortcuts)
 
 Import 18 ready-to-use CC0 packs (AI Prompts & Code Review, DevOps K8s/Docker/SSH, Git & Terminal, SQL, Customer Support, IT Helpdesk, Technical Recruiters, Sales SDRs, Accounting & Finance, Clinical SOAP notes, Real Estate, Founders, Legal) in one click at [slashtype.co/snippet-packs](https://slashtype.co/snippet-packs?utm_source=homebrew) or grab open-format files in [founden-bot/mac-snippet-packs](https://github.com/founden-bot/mac-snippet-packs).
+
+## Free Team Snippet Packs, Browser CSV Importer & MCP Server
+
+- **Zero-login live `/snippet` playground:** [slashtype.co](https://slashtype.co)
+- **Browser TextExpander/Alfred/Raycast/Espanso CSV Importer & Savings Calculator:** [slashtype.co/import-snippets](https://slashtype.co/import-snippets)
+- **35 Open-Source CC BY 4.0 Mac & Team Snippet Packs (436 shortcuts):** [founden-bot/team-snippet-packs](https://github.com/founden-bot/team-snippet-packs)
+- **Public Remote MCP Server (Streamable HTTP, no auth):** `https://slashtype.co/api/mcp` ([llms-full.txt](https://slashtype.co/llms-full.txt))
+- **Flat pricing:** Free for 20 snippets on 1 Mac | [$39 once for life (5 Macs)](https://slashtype.co/pricing) | [$240/yr flat Team (up to 25 Macs)](https://slashtype.co/teams)
