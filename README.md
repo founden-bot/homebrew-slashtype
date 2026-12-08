@@ -14,7 +14,7 @@ Or install and pair in one step from Terminal:
 curl -fsSL https://slashtype.co/install/homebrew | sh
 ```
 
-## Why Slashtype (v0.2.1)
+## Why Slashtype (v0.2.2)
 
 - **Native Swift + AppKit (~470 KB)**: Apple Developer ID signed & notarized, macOS hardened runtime, zero Electron overhead, local offline cache.
 - **Terminal & Remote Desktop aware**: Pastes multi-line commands atomically in local terminals (never fires `Return` mid-command, concealed/transient pasteboard) and switches to layout-aware keystrokes inside Screen Sharing, Parsec, Windows App (RDP), Jump Desktop, and VNC ([details](https://slashtype.co/terminal-and-ssh-snippets-mac?utm_source=homebrew)).
