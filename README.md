@@ -14,9 +14,9 @@ Or install and pair in one step from Terminal:
 curl -fsSL https://slashtype.co/install/homebrew | sh
 ```
 
-## Why Slashtype (v0.2.2)
+## Why Slashtype (v0.2.4)
 
-- **Native Swift + AppKit (~470 KB)**: Apple Developer ID signed & notarized, macOS hardened runtime, zero Electron overhead, local offline cache.
+- **Native Swift + AppKit (under 600 KB)**: Apple Developer ID signed & notarized, macOS hardened runtime, zero Electron overhead, local offline cache.
 - **Terminal & Remote Desktop aware**: Pastes multi-line commands atomically in local terminals (never fires `Return` mid-command, concealed/transient pasteboard) and switches to layout-aware keystrokes inside Screen Sharing, Parsec, Windows App (RDP), Jump Desktop, and VNC ([details](https://slashtype.co/terminal-and-ssh-snippets-mac?utm_source=homebrew)).
 - **Works with Raycast & Alfred**: Official Raycast Store extension ([raycast.com/slashtype/slashtype](https://www.raycast.com/slashtype/slashtype) / `raycast://extensions/slashtype/slashtype`) and Alfred workflow included.
 - **Easy migration**: Import Raycast JSON, Alfred `.alfredsnippets`, TextExpander CSV, Espanso YAML, aText CSV, or macOS Text Substitutions in one step.
