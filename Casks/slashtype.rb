@@ -1,6 +1,6 @@
 cask "slashtype" do
-  version "0.2.5"
-  sha256 "02eaa1bba9088ff4fcd80094a65870e614d3c4058b5fd41efc7ea32043c9dd08"
+  version "0.3.0"
+  sha256 "e62f0a85ef39af1dcaad85f4c31c3a4fb75129abbae92733b53213c06ac4f72c"
 
   url "https://slashtype.co/download/Slashtype-#{version}.zip"
   name "Slashtype"
@@ -15,8 +15,8 @@ cask "slashtype" do
   zap trash: "~/Library/Application Support/Slashtype"
 
   caveats <<~EOS
-    On first launch Slashtype offers to connect this Mac to your snippet library
-    at https://slashtype.co (free to start). Then allow Slashtype under
+    Open Slashtype to connect your snippet library at https://slashtype.co
+    (free to start) and manage snippets natively. Then allow Slashtype under
     System Settings > Privacy & Security > Accessibility.
   EOS
 end
