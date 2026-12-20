@@ -8,6 +8,8 @@ Native Swift + AppKit menu-bar text expander for macOS (Apple Developer ID notar
 brew install --cask founden-bot/slashtype/slashtype
 ```
 
+Open Slashtype and choose **Connect in Browser**. Create a [free library](https://slashtype.co/app?setup=mac) or sign in, then compare the codes and select **Connect**. Allow Slashtype in **System Settings → Privacy & Security → Accessibility** so it can expand your shortcuts.
+
 Or install and pair in one step from Terminal:
 
 ```bash
