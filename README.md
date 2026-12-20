@@ -14,9 +14,9 @@ Or install and pair in one step from Terminal:
 curl -fsSL https://slashtype.co/install/homebrew | sh
 ```
 
-## Why Slashtype (v0.2.4)
+## Why Slashtype
 
-- **Native Swift + AppKit (under 600 KB)**: Apple Developer ID signed & notarized, macOS hardened runtime, zero Electron overhead, local offline cache.
+- **Native Swift + AppKit**: Apple Developer ID signed & notarized, macOS hardened runtime, zero Electron overhead, local offline cache.
 - **Terminal & Remote Desktop aware**: Pastes multi-line commands atomically in local terminals (never fires `Return` mid-command, concealed/transient pasteboard) and switches to layout-aware keystrokes inside Screen Sharing, Parsec, Windows App (RDP), Jump Desktop, and VNC ([details](https://slashtype.co/terminal-and-ssh-snippets-mac?utm_source=homebrew)).
 - **Works with Raycast & Alfred**: Official Raycast Store extension ([raycast.com/slashtype/slashtype](https://www.raycast.com/slashtype/slashtype) / `raycast://extensions/slashtype/slashtype`) and Alfred workflow included.
 - **Easy migration**: Import Raycast JSON, Alfred `.alfredsnippets`, TextExpander CSV, Espanso YAML, aText CSV, or macOS Text Substitutions in one step.
@@ -81,8 +81,8 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 - **Browser Extension (Windows / Linux / Edge / Firefox / Chromium):** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lpmliicfbpblhgjpckomlainmdkkcbbp) · [Firefox Add-ons](https://addons.mozilla.org/addon/slashtype-text-expander/) · [Open-source extension repo](https://github.com/founden-bot/slashtype-browser-extension)
 - **Raycast Store:** [Slashtype on Raycast Store](https://www.raycast.com/slashtype/slashtype)
 
-## Release 0.3.4 & Switcher Guides
+## Releases and migration guides
 
-- **Latest cask version:** `0.3.4` (native Swift desktop app + menu bar companion, Universal Apple Silicon & Intel, macOS 13+, Apple notarized)
+- [Current release and checksums](https://github.com/founden-bot/slashtype/releases/latest) (native Swift desktop app + menu bar companion, Universal Apple Silicon & Intel, macOS 13+, Apple notarized)
 - **Pricing:** Free for 20 snippets on 1 Mac, **$39 once for life** (5 Macs, no subscription), **$240/year flat** for up to 25 team Macs, or included on [Setapp](https://slashtype.co/setapp).
 - **Migration & Localized Guides:** [English](https://slashtype.co/textexpander-alternative) | [Deutsch](https://slashtype.co/de/textexpander-alternative-mac) | [Français](https://slashtype.co/fr/alternative-textexpander-mac) | [Español](https://slashtype.co/es/alternativa-textexpander-mac) | [Nederlands](https://slashtype.co/nl/textexpander-alternatief-mac) | [日本語](https://slashtype.co/ja/textexpander-mac)
