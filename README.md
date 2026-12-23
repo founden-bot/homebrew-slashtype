@@ -8,9 +8,9 @@ Native Swift + AppKit menu-bar text expander for macOS (Apple Developer ID notar
 brew install --cask founden-bot/slashtype/slashtype
 ```
 
-Open Slashtype and choose **Connect in Browser**. Create a [free library](https://slashtype.co/app?setup=mac) or sign in, then compare the codes and select **Connect**. Allow Slashtype in **System Settings → Privacy & Security → Accessibility** so it can expand your shortcuts.
+Open Slashtype: it works right away with three ready snippets, no account needed, in 29 languages. Allow it in **System Settings → Privacy & Security → Accessibility** so it can expand your shortcuts. To have your snippets on every Mac, connect a [free library](https://slashtype.co/app?setup=mac) in the app.
 
-Or install and pair in one step from Terminal:
+Or install and connect a library in one step from Terminal:
 
 ```bash
 curl -fsSL https://slashtype.co/install/homebrew | sh
@@ -19,7 +19,7 @@ curl -fsSL https://slashtype.co/install/homebrew | sh
 ## Why Slashtype
 
 - **Native Swift + AppKit**: Apple Developer ID signed & notarized, macOS hardened runtime, zero Electron overhead, local offline cache.
-- **Terminal & Remote Desktop aware**: Pastes multi-line commands atomically in local terminals (never fires `Return` mid-command, concealed/transient pasteboard) and switches to layout-aware keystrokes inside Screen Sharing, Parsec, Windows App (RDP), Jump Desktop, and VNC ([details](https://slashtype.co/terminal-and-ssh-snippets-mac?utm_source=homebrew)).
+- **Terminal & Remote Desktop aware**: Pastes snippets into local terminals and switches to layout-aware keystrokes inside Screen Sharing, Parsec, Windows App (RDP), Jump Desktop, and VNC ([details](https://slashtype.co/terminal-and-ssh-snippets-mac?utm_source=homebrew)).
 - **Works with Raycast & Alfred**: Official Raycast Store extension ([raycast.com/slashtype/slashtype](https://www.raycast.com/slashtype/slashtype) / `raycast://extensions/slashtype/slashtype`) and Alfred workflow included.
 - **Easy migration**: Import Raycast JSON, Alfred `.alfredsnippets`, TextExpander CSV, Espanso YAML, aText CSV, or macOS Text Substitutions in one step.
 - **No-subscription Personal option**: Free for 20 snippets on 1 Mac (no card). Personal: **$39 once for life** (or $24/yr) for unlimited snippets across up to 5 Macs. Team: **$240/yr flat** (or $29/mo) for up to 25 team Macs ([TextExpander Team comparison](https://slashtype.co/textexpander-alternative)).
