@@ -1,6 +1,6 @@
 cask "slashtype" do
-  version "0.3.17"
-  sha256 "e05c6e63d14efe26eaaf0b3537452f9082f6e61c1acf27e79824d1faebe93c69"
+  version "0.3.18"
+  sha256 "8eb64430995fd637ece8f366af32c69d6707d49b0c85b2c93cb1ecb870896327"
 
   url "https://github.com/founden-bot/slashtype/releases/download/v#{version}/Slashtype-#{version}.zip"
   name "Slashtype"
