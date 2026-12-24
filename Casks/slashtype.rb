@@ -25,8 +25,8 @@ cask "slashtype" do
   ]
 
   caveats <<~EOS
-    Open Slashtype to start: no account needed. To let it type your snippets,
-    allow it under System Settings > Privacy & Security > Accessibility.
-    To have your snippets on every Mac, connect a free account in the app.
+    Open Slashtype to start: no account needed (up to 20 snippets free on 1 Mac).
+    To let it type your snippets, allow it under System Settings > Privacy & Security > Accessibility.
+    Connect an account in the app to edit in the browser, or sync across up to 5 Macs with Personal.
   EOS
 end
