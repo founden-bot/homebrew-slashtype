@@ -103,3 +103,10 @@ brew install founden-bot/slashtype/slashtype-convert
 slashtype-convert --list-packs
 slashtype-convert my-textexpander.csv --to slashtype -o slashtype.json --seats 10
 ```
+
+## January 2027 Renewal Switchers (TextExpander, Magical, PhraseExpress)
+
+- **1-click local snippet importer (CSV, `.textexpander`, Raycast JSON, Alfred, Espanso YAML):** https://slashtype.co/import-snippets
+- **Side-by-side 2027 savings calculator:** https://slashtype.co/savings-calculator
+- **Comparison guides:** [TextExpander alternative](https://slashtype.co/textexpander-alternative) · [Magical alternative for Mac & Windows](https://slashtype.co/magical-alternative-mac) · [PhraseExpress alternative](https://slashtype.co/phraseexpress-alternative)
+- **Pricing:** Free for 20 snippets on 1 computer · **$39 once for life** (5 computers) · **$99/yr flat Team Starter** (up to 10 computers through 31 March 2027) · **$240/yr flat Team** (25 computers).
