@@ -110,3 +110,9 @@ slashtype-convert my-textexpander.csv --to slashtype -o slashtype.json --seats 1
 - **Side-by-side 2027 savings calculator:** https://slashtype.co/savings-calculator
 - **Comparison guides:** [TextExpander alternative](https://slashtype.co/textexpander-alternative) · [Magical alternative for Mac & Windows](https://slashtype.co/magical-alternative-mac) · [PhraseExpress alternative](https://slashtype.co/phraseexpress-alternative)
 - **Pricing:** Free for 20 snippets on 1 computer · **$39 once for life** (5 computers) · **$99/yr flat Team Starter** (up to 10 computers through 31 March 2027) · **$240/yr flat Team** (25 computers).
+
+### Localized Guides (日本語 · 한국어 · Deutsch · Français · Español · Nederlands)
+
+- **日本語:** [PhraseExpress代替](https://slashtype.co/ja/phraseexpress-alternative?utm_source=github-homebrew) · [Text Blaze代替](https://slashtype.co/ja/text-blaze-alternative?utm_source=github-homebrew) · [TextExpander代替](https://slashtype.co/ja/textexpander-mac?utm_source=github-homebrew)
+- **한국어:** [TextExpander 대안](https://slashtype.co/ko/textexpander-alternative-mac?utm_source=github-homebrew) · [Windows 상용구 입력기](https://slashtype.co/ko/windows-text-expander?utm_source=github-homebrew)
+- **Europe:** [DE Text Blaze](https://slashtype.co/de/text-blaze-alternative?utm_source=github-homebrew) · [FR PhraseExpress](https://slashtype.co/fr/alternative-phraseexpress?utm_source=github-homebrew) · [ES PhraseExpress](https://slashtype.co/es/alternativa-phraseexpress?utm_source=github-homebrew) · [NL PhraseExpress](https://slashtype.co/nl/phraseexpress-alternatief?utm_source=github-homebrew)
