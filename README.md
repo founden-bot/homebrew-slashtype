@@ -92,3 +92,14 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 ## Sync Across Windows, IDEs & Team Inboxes
 
 One Slashtype library syncs across [Mac](https://slashtype.co), [Windows](https://slashtype.co/windows), [VS Code / Cursor / Windsurf (.vsix)](https://github.com/founden-bot/slashtype-vscode), [Edge & Firefox](https://slashtype.co/browser-extension), [Slack](https://slashtype.co/slack), [Zendesk](https://slashtype.co/zendesk), [Crisp](https://slashtype.co/crisp), [Intercom](https://slashtype.co/intercom), [LiveChat](https://slashtype.co/livechat), [Front](https://slashtype.co/front), [Help Scout](https://slashtype.co/helpscout), [Missive](https://slashtype.co/missive), [Pipedrive](https://slashtype.co/pipedrive), [Trello](https://slashtype.co/trello), [Gmail](https://slashtype.co/gmail), and [Outlook](https://slashtype.co/outlook).
+
+
+## Snippet Converter & Vertical Packs CLI (`slashtype-convert`)
+
+Convert TextExpander CSV, Raycast JSON, Espanso YAML, Alfred `.alfredsnippets`, and macOS `.plist` files 100% locally in Terminal, or export 8 vertical snippet packs (127 shortcuts):
+
+```bash
+brew install founden-bot/slashtype/slashtype-convert
+slashtype-convert --list-packs
+slashtype-convert my-textexpander.csv --to slashtype -o slashtype.json --seats 10
+```
