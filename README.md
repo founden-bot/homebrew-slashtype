@@ -8,7 +8,7 @@ Native Swift + AppKit menu-bar text expander for macOS (Apple Developer ID notar
 brew install --cask founden-bot/slashtype/slashtype
 ```
 
-Open Slashtype: it works right away with three ready snippets, no account needed, in 29 languages. Allow it in **System Settings → Privacy & Security → Accessibility** so it can expand your shortcuts. To have your snippets on every Mac, connect a [free library](https://slashtype.co/app?setup=mac) in the app.
+Open Slashtype: it works right away, no account needed, in 29 languages. It offers to bring over the snippets you already have in Espanso, Alfred and the Mac's own text replacements, and reads the files TextExpander, Raycast and aText export. Allow it in **System Settings → Privacy & Security → Accessibility** so it can expand your shortcuts. To have your snippets on every Mac, connect a [free library](https://slashtype.co/app?setup=mac) in the app.
 
 Or install and connect a library in one step from Terminal:
 
