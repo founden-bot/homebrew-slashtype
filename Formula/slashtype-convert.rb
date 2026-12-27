@@ -1,8 +1,8 @@
 class SlashtypeConvert < Formula
   desc "Zero-dependency local snippet converter & vertical pack CLI for TextExpander, Raycast, Espanso, Alfred, and Slashtype"
   homepage "https://slashtype.co/snippet-converter?utm_source=homebrew-cli"
-  url "https://github.com/founden-bot/alfred-espanso-raycast-migration/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "7c67de8aa9e20aecac83f7faaa05be1d1c4a0c36c4ec005f6ae155d38fddac80"
+  url "https://github.com/founden-bot/alfred-espanso-raycast-migration/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "0ed5250ecc5860bde8b343a72acc46fd0125a694936c297308842318668d5741"
   license "MIT"
 
   def install
@@ -11,7 +11,7 @@ class SlashtypeConvert < Formula
 
   def caveats
     <<~EOS
-      Convert any TextExpander CSV, Raycast JSON, Espanso YAML, Alfred .alfredsnippets,
+      Convert any TextExpander CSV, Raycast JSON, Espanso YAML, Alfred .alfredsnippets, Text Blaze JSON,
       or macOS Text Substitutions.plist locally with zero uploads:
         slashtype-convert export.csv --to slashtype -o slashtype.json
 
@@ -25,7 +25,7 @@ class SlashtypeConvert < Formula
   end
 
   test do
-    assert_match "slashtype-convert 1.0.0", shell_output("#{bin}/slashtype-convert --version")
+    assert_match "slashtype-convert 1.1.0", shell_output("#{bin}/slashtype-convert --version")
     assert_match "clinicians-soap-notes", shell_output("#{bin}/slashtype-convert --list-packs")
   end
 end
