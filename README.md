@@ -19,6 +19,18 @@ Or install and connect a library in one step from Terminal:
 curl -fsSL https://slashtype.co/install/homebrew | sh
 ```
 
+## Slashtype Clipboard for Mac (100% Offline, $4.99 Once)
+
+Need fast clipboard history & saved texts on macOS with **zero network permission** (safe for passwords, API keys, clinical notes, and legal clauses)? Install the standalone native Swift app from this tap:
+
+```bash
+brew install --cask founden-bot/slashtype/slashtype-clipboard
+```
+
+- **Zero network entitlement:** macOS App Sandbox prevents any outbound connection; no account required.
+- **Automatic secret filtering:** Skips password-manager concealed items (`org.nspasteboard.ConcealedType`), plus per-app exclusions and local history retention.
+- **Pricing:** 7-day free trial, then [**$4.99 once via direct Stripe checkout**](https://slashtype.co/clipboard-manager-for-mac?utm_source=homebrew-clipboard&utm_medium=homebrew&utm_campaign=direct-workflow-pull-jan27) (no subscription).
+
 ## Why Slashtype
 
 - **Native Swift + AppKit**: Apple Developer ID signed & notarized, macOS hardened runtime, zero Electron overhead, local offline cache.
