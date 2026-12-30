@@ -1,5 +1,8 @@
 # Homebrew Tap for Slashtype
 
+
+> **New Year 2027 offer (through January 31, 2027):** [Slashtype Personal Lifetime is **$19 once**](https://slashtype.co/deal/newyear?utm_source=github) instead of $39 (code `NEWYEAR27` applied automatically) — unlimited snippets across up to 5 Mac & Windows computers, no subscription. Teams: **$99/yr flat** for up to 10 computers ([Team Starter](https://slashtype.co/pricing?plan=team_starter_year&utm_source=github#plans)).
+
 Native Swift + AppKit menu-bar text expander for macOS (Apple Developer ID notarized, Universal Apple Silicon + Intel) that keeps one cloud snippet library synced across all your Macs. Type `/keyword` in any app (Terminal, iTerm2, Warp, VS Code, browsers, Slack, Mail, and Screen Sharing / Parsec / RDP windows) and get the full text, offline-ready.
 
 ## Install with Homebrew
