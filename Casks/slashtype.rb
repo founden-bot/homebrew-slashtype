@@ -1,6 +1,6 @@
 cask "slashtype" do
-  version "0.3.27"
-  sha256 "bb7254775520ed2e7efc0b33cef558d4b9ca2ede01ca35d1f3e33a9af798a7e4"
+  version "0.3.28"
+  sha256 "af5f40aa081e9691a2bc67d6271e6024b183ce9eb6bcd9e8fb88b07723d33f27"
 
   url "https://github.com/founden-bot/slashtype/releases/download/v#{version}/Slashtype-#{version}.zip"
   name "Slashtype"
@@ -26,7 +26,8 @@ cask "slashtype" do
 
   caveats <<~EOS
     Open Slashtype to start: no account needed (up to 20 snippets free on 1 Mac).
-    To let it type your snippets, allow it under System Settings > Privacy & Security > Accessibility.
+    Quick Search (Control-Command-/) works right away with no macOS permission.
+    For automatic /keyword typing: on macOS 27.3+, add Slashtype in System Settings > Privacy & Security > System & App Protection Override (click +, choose Slashtype, then Override System Protections); on earlier macOS, allow it under Privacy & Security > Accessibility.
     Connect an account in the app to edit in the browser, or sync up to 5 computers, Mac and Windows, with Personal.
   EOS
 end
